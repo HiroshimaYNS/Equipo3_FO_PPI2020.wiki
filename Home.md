@@ -3,7 +3,7 @@
 ##**Descripción del proyecto**_____```
 
 ### Autores
-Integrante1
-Integrante2
-Integrante3
-Integrante4
+Juan Jose Escobar Rincon
+Michael Stiven Santana Carrillo
+Juan Diego Buitrago Castro
+Juan Esteban Colorado
