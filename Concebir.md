@@ -18,39 +18,55 @@ Es un  proyecto para un público general, que tiene una  necesidad de alimentars
 
 **NOMBRE:**
 Juan Jose Escobar Rincon
+
 **FUNCION:**
 Lider-Programador
+
 **RELEVANCIA:**
 Alta
+
 **ROL EN EL SISTEMA:**
 Desarrollador
+
 **CONTACTO:**
 escobarrinconjuanjose812017@gmail.com
+
 **RESPONSABILIDADES**
 Organizar al equipo y probar que la comunicación y trabajo entre todos sea correcta
+
 **CONOCIMIENTO: **
 Conoce la estructura del sistema, el cómo se forma y documentación usada en la aplicación
+
+
 **DISPONIBILIDAD:**
 Disponibilidad a la hora de trabajar
+
 **OBJETIVOS:**
 Tener lista la aplicación en el tiempo estimado y así satisfacer las necesidades de los clientes que la necesiten
 
 **NOMBRE:**
 Michael Santana Carrillo
+
 **FUNCIÓN:**
 Documentador-Programador
+
 **RELEVANCIA:**
 Alta
+
 **ROL EN EL SISTEMA:**
 Desarrollador
+
 **CONTACTO:**
 maikolsantana1406@gmail.com
+
 **RESPONSABILIDADES:**
 Investigar, organizar y redactar información relacionada al proyecto y documentos del mismo
-CONOCIMIENTO: 
+CONOCIMIENTO:
 Habilidades de redacción y elaboración de documentos de este tipo
+
 **DISPONIBILIDAD:**
 Disponibilidad a la hora de trabajar
+
 **OBJETIVOS:**
 Tener un documento con la información del proyecto en orden y con la información debida.
 
