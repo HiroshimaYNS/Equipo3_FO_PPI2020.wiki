@@ -180,7 +180,7 @@ Disponibilidad para retroalimentar a los estudiantes en horarios propuestos
 
 **OBJETIVOS:**
 Facilitar  el proceso de aprendizaje de los temas que se verán
-_________________________________________________________________________________________________-
+_________________________________________________________________________________________________
 
 # TABLERO DE VISIÓN DEL PRODUCTO
 ## VISIÓN:
