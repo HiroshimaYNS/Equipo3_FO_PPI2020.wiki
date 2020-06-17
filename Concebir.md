@@ -15,125 +15,121 @@ Las malas prácticas alimenticias en la población general de colombia y en espe
 Es un  proyecto para un público general, que tiene una  necesidad de alimentarse de manera adecuada, y ejercitarse con ejercicios útiles correspondientes a su edad y peso, se llama [ nombre del producto ], esta es una aplicación que te ayudará a como alimentarte de manera adecuada, con rutinas de ejercicio muy generales, que pudiese hacer cualquier persona; el beneficio de nuestra aplicación es que esta tiene de tips de cocina sana, alimentación y ejercicios y un control de calorías para el que quiera usarlo, nuestros competidores se especifican mucho en alguna de las partes ya declaradas, por lo tanto nosotros queremos unir todo esto y hacer que esta se caracterice mejor
 
 ## INTERESADOS
-NOMBRE
+**NOMBRE:**
 Juan Jose Escobar Rincon
-FUNCION
+**FUNCION:**
 Lider-Programador
-RELEVANCIA
+**RELEVANCIA:**
 Alta
-ROL EN EL SISTEMA
+**ROL EN EL SISTEMA:**
 Desarrollador
-CONTACTO
+**CONTACTO:**
 escobarrinconjuanjose812017@gmail.com
-RESPONSABILIDADES
+**RESPONSABILIDADES**
 Organizar al equipo y probar que la comunicación y trabajo entre todos sea correcta
-CONOCIMIENTO 
+**CONOCIMIENTO: **
 Conoce la estructura del sistema, el cómo se forma y documentación usada en la aplicación
-RESPONSABILIDAD
+**DISPONIBILIDAD:**
 Disponibilidad a la hora de trabajar
-OBJETIVOS
+**OBJETIVOS:**
 Tener lista la aplicación en el tiempo estimado y así satisfacer las necesidades de los clientes que la necesiten
 
-
-
-NOMBRE
+**NOMBRE:**
 Michael Santana Carrillo
-FUNCION
+**FUNCIÓN:**
 Documentador-Programador
-RELEVANCIA
+**RELEVANCIA:**
 Alta
-ROL EN EL SISTEMA
+**ROL EN EL SISTEMA:**
 Desarrollador
-CONTACTO
+**CONTACTO:**
 maikolsantana1406@gmail.com
-RESPONSABILIDADES
+**RESPONSABILIDADES:**
 Investigar, organizar y redactar información relacionada al proyecto y documentos del mismo
-CONOCIMIENTO 
+CONOCIMIENTO: 
 Habilidades de redacción y elaboración de documentos de este tipo
-RESPONSABILIDAD
+**DISPONIBILIDAD:**
 Disponibilidad a la hora de trabajar
-OBJETIVOS
+**OBJETIVOS:**
 Tener un documento con la información del proyecto en orden y con la información debida.
 
-NOMBRE
+**NOMBRE:**
 Juan Diego Buitrago Castro
-FUNCIÓN
+**FUNCIÓN:**
 Tester-Programador
-RELEVANCIA
+**RELEVANCIA:**
 Alta
-ROL EN EL SISTEMA
+**ROL EN EL SISTEMA:**
 Testear el proyecto para hallar así posibles fallas y corregir y dar a conocer sobre estas.
-CONTACTO
+**CONTACTO:**
 songohan853@gmail.com
-RESPONSABILIDADES
+**RESPONSABILIDADES:**
 Llevar a cabo pruebas de rendimiento como funcionales teniendo así un control de calidad de este.
-CONOCIMIENTO
+**CONOCIMIENTO:**
 Conocimiento de lenguajes de consulta de base de datos.
-RESPONSABILIDAD
+**DISPONIBILIDAD:**
 Disponibilidad a la hora de trabajar
-OBJETIVOS
+**OBJETIVOS:**
 Buscar todos los fallos posibles en la aplicación antes de que este salga a la producción.
 
 
-NOMBRE
+**NOMBRE:**
 Juan Esteban Colorado Capera
-FUNCION
+**FUNCION:**
 Diseñador-Programador
-RELEVANCIA
+**RELEVANCIA:**
 Alta
-ROL EN EL SISTEMA
+**ROL EN EL SISTEMA:**
 Asegurarse de que la aplicación cumpla con los requisitos no funcionales, que sea llamativa a la vista.
-CONTACTO
+**CONTACTO:**
 juanesotaku100@gmail.com
-RESPONSABILIDADES
+**RESPONSABILIDADES:**
 Asegurarse de que los requisitos no funcionales sean incluidos dentro del proyecto de forma estética.
-CONOCIMIENTO
+**CONOCIMIENTO:**
 habilidades esteticas y artisticas, y conocimiento de los lenguajes de programación. 
-RESPONSABILIDAD 
+**DISPONIBILIDAD:**
 Disponibilidad a la hora de trabajar 
-OBJETIVOS
+**OBJETIVOS:**
 Que la aplicación sea estéticamente atractiva, se incluyan los objetivos no funcionales dentro de la misma.
 
 
 
-NOMBRE
+**NOMBRE:**
 Claudia Marcela Raquejo
-FUNCION
+**FUNCION:**
 Profesora
-RELEVANCIA
+**RELEVANCIA:**
 Alta
-ROL EN EL SISTEMA
+**ROL EN EL SISTEMA:**
 Analizar el resultado final, cerciorarse que se hayan incluido efectivamente todos los requisitos y valorar el proceso. 
-CONTACTO
+**CONTACTO:**
 claudia.raquejo@iefedericoozanam.edu.co
-RESPONSABILIDADES
+**RESPONSABILIDADES:**
 Ayudar y aconsejar durante nuestro proceso de formación.
-CONOCIMIENTO
+**CONOCIMIENTO:**
 habilidades certificadas de programación y manejo de aplicaciones móviles.
-RESPONSABILIDAD 
+**DISPONIBILIDAD: **
 Disponibilidad para los estudiantes en horarios determinados
-OBJETIVOS
+**OBJETIVOS:**
 facilitar un poco el proceso de aprendizaje de los estudiantes.
 
 
-NOMBRE
+**NOMBRE:**
 Santiago Henao Galeano
-FUNCION
+**FUNCION:**
 Profesor
-RELEVANCIA 
+**RELEVANCIA:** 
 Alta
-ROL DEL SISTEMA
+**ROL DEL SISTEMA:**
 Análisis del proyecto, en su formación y en la formación de los estudiantes en los conocimientos vistos en la materia
-CONTACTO 
-
-
-RESPONSABILIDADES
+**CONTACTO:**
+**RESPONSABILIDADES:**
 Ayudar y aconsejar durante nuestro proceso de formación para mejorar el conocimiento de nuevos temas, y adquirir habilidades de interpretación de requerimientos y demás
-CONOCIMIENTO
+**CONOCIMIENTO:**
 Conocimiento de análisis de situaciones problema, de cómo solucionarlas, siguiendo unos pasos establecidos
-RESPONSABILIDAD
+**DISPONIBILIDAD:**
 Disponibilidad para retroalimentar a los estudiantes en horarios propuestos
-OBJETIVOS
+**OBJETIVOS:**
 Facilitar  el proceso de aprendizaje de los temas que se verán
 
 
