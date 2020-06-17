@@ -1,5 +1,141 @@
 
-DIAGRAMA ESPINA DE PESCADO 
+# DIAGRAMA ESPINA DE PESCADO**
+
+
+
+# SEMANA 2
+## INTRODUCCIÓN AL PROYECTO 
+
+El proyecto se basa en la concientización de las prácticas alimentarias causadas por diferentes factores, que generan problemas en el público general, especialmente a los jóvenes. Se implementaran diferentes medidas para llevar a cabo el proyecto como recetas nutritivas y un control de calorías, entre otros.
+
+## DECLARACIÓN  DEL PROBLEMA 
+Las malas prácticas alimenticias en la población general de colombia y en especial los jóvenes, son causadas principalmente por la desinformación en temas de alimentación, el sedentarismo y la constante publicidad agresiva en los medios de comunicación sobre alimentos poco nutritivos como productos empaquetados, comida chatarra y bebidas azucaradas, entre otras, lo que genera una problemática en la alimentación del público general y en especial los jóvenes qué son los más susceptibles y que suelen llegar a tener problemas como obesidad o otro tipo de trastornos alimenticios debido a malas prácticas alimenticias.
+
+## Visión del producto
+Es un  proyecto para un público general, que tiene una  necesidad de alimentarse de manera adecuada, y ejercitarse con ejercicios útiles correspondientes a su edad y peso, se llama [ nombre del producto ], esta es una aplicación que te ayudará a como alimentarte de manera adecuada, con rutinas de ejercicio muy generales, que pudiese hacer cualquier persona; el beneficio de nuestra aplicación es que esta tiene de tips de cocina sana, alimentación y ejercicios y un control de calorías para el que quiera usarlo, nuestros competidores se especifican mucho en alguna de las partes ya declaradas, por lo tanto nosotros queremos unir todo esto y hacer que esta se caracterice mejor
+
+## INTERESADOS
+NOMBRE
+Juan Jose Escobar Rincon
+FUNCION
+Lider-Programador
+RELEVANCIA
+Alta
+ROL EN EL SISTEMA
+Desarrollador
+CONTACTO
+escobarrinconjuanjose812017@gmail.com
+RESPONSABILIDADES
+Organizar al equipo y probar que la comunicación y trabajo entre todos sea correcta
+CONOCIMIENTO 
+Conoce la estructura del sistema, el cómo se forma y documentación usada en la aplicación
+RESPONSABILIDAD
+Disponibilidad a la hora de trabajar
+OBJETIVOS
+Tener lista la aplicación en el tiempo estimado y así satisfacer las necesidades de los clientes que la necesiten
+
+
+
+NOMBRE
+Michael Santana Carrillo
+FUNCION
+Documentador-Programador
+RELEVANCIA
+Alta
+ROL EN EL SISTEMA
+Desarrollador
+CONTACTO
+maikolsantana1406@gmail.com
+RESPONSABILIDADES
+Investigar, organizar y redactar información relacionada al proyecto y documentos del mismo
+CONOCIMIENTO 
+Habilidades de redacción y elaboración de documentos de este tipo
+RESPONSABILIDAD
+Disponibilidad a la hora de trabajar
+OBJETIVOS
+Tener un documento con la información del proyecto en orden y con la información debida.
+
+NOMBRE
+Juan Diego Buitrago Castro
+FUNCIÓN
+Tester-Programador
+RELEVANCIA
+Alta
+ROL EN EL SISTEMA
+Testear el proyecto para hallar así posibles fallas y corregir y dar a conocer sobre estas.
+CONTACTO
+songohan853@gmail.com
+RESPONSABILIDADES
+Llevar a cabo pruebas de rendimiento como funcionales teniendo así un control de calidad de este.
+CONOCIMIENTO
+Conocimiento de lenguajes de consulta de base de datos.
+RESPONSABILIDAD
+Disponibilidad a la hora de trabajar
+OBJETIVOS
+Buscar todos los fallos posibles en la aplicación antes de que este salga a la producción.
+
+
+NOMBRE
+Juan Esteban Colorado Capera
+FUNCION
+Diseñador-Programador
+RELEVANCIA
+Alta
+ROL EN EL SISTEMA
+Asegurarse de que la aplicación cumpla con los requisitos no funcionales, que sea llamativa a la vista.
+CONTACTO
+juanesotaku100@gmail.com
+RESPONSABILIDADES
+Asegurarse de que los requisitos no funcionales sean incluidos dentro del proyecto de forma estética.
+CONOCIMIENTO
+habilidades esteticas y artisticas, y conocimiento de los lenguajes de programación. 
+RESPONSABILIDAD 
+Disponibilidad a la hora de trabajar 
+OBJETIVOS
+Que la aplicación sea estéticamente atractiva, se incluyan los objetivos no funcionales dentro de la misma.
+
+
+
+NOMBRE
+Claudia Marcela Raquejo
+FUNCION
+Profesora
+RELEVANCIA
+Alta
+ROL EN EL SISTEMA
+Analizar el resultado final, cerciorarse que se hayan incluido efectivamente todos los requisitos y valorar el proceso. 
+CONTACTO
+claudia.raquejo@iefedericoozanam.edu.co
+RESPONSABILIDADES
+Ayudar y aconsejar durante nuestro proceso de formación.
+CONOCIMIENTO
+habilidades certificadas de programación y manejo de aplicaciones móviles.
+RESPONSABILIDAD 
+Disponibilidad para los estudiantes en horarios determinados
+OBJETIVOS
+facilitar un poco el proceso de aprendizaje de los estudiantes.
+
+
+NOMBRE
+Santiago Henao Galeano
+FUNCION
+Profesor
+RELEVANCIA 
+Alta
+ROL DEL SISTEMA
+Análisis del proyecto, en su formación y en la formación de los estudiantes en los conocimientos vistos en la materia
+CONTACTO 
+
+
+RESPONSABILIDADES
+Ayudar y aconsejar durante nuestro proceso de formación para mejorar el conocimiento de nuevos temas, y adquirir habilidades de interpretación de requerimientos y demás
+CONOCIMIENTO
+Conocimiento de análisis de situaciones problema, de cómo solucionarlas, siguiendo unos pasos establecidos
+RESPONSABILIDAD
+Disponibilidad para retroalimentar a los estudiantes en horarios propuestos
+OBJETIVOS
+Facilitar  el proceso de aprendizaje de los temas que se verán
+
 
 
 
