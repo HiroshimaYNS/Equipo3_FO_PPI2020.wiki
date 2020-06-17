@@ -34,15 +34,15 @@ escobarrinconjuanjose812017@gmail.com
 **RESPONSABILIDADES**
 Organizar al equipo y probar que la comunicación y trabajo entre todos sea correcta
 
-**CONOCIMIENTO: **
+**CONOCIMIENTO:**
 Conoce la estructura del sistema, el cómo se forma y documentación usada en la aplicación
-
 
 **DISPONIBILIDAD:**
 Disponibilidad a la hora de trabajar
 
 **OBJETIVOS:**
 Tener lista la aplicación en el tiempo estimado y así satisfacer las necesidades de los clientes que la necesiten
+_________________________________________________________________________________________________________________
 
 **NOMBRE:**
 Michael Santana Carrillo
@@ -69,86 +69,118 @@ Disponibilidad a la hora de trabajar
 
 **OBJETIVOS:**
 Tener un documento con la información del proyecto en orden y con la información debida.
+____________________________________________________________________________________________________
 
 **NOMBRE:**
 Juan Diego Buitrago Castro
+
 **FUNCIÓN:**
 Tester-Programador
+
 **RELEVANCIA:**
 Alta
+
 **ROL EN EL SISTEMA:**
 Testear el proyecto para hallar así posibles fallas y corregir y dar a conocer sobre estas.
+
 **CONTACTO:**
 songohan853@gmail.com
+
 **RESPONSABILIDADES:**
 Llevar a cabo pruebas de rendimiento como funcionales teniendo así un control de calidad de este.
+
 **CONOCIMIENTO:**
 Conocimiento de lenguajes de consulta de base de datos.
+
 **DISPONIBILIDAD:**
 Disponibilidad a la hora de trabajar
+
 **OBJETIVOS:**
 Buscar todos los fallos posibles en la aplicación antes de que este salga a la producción.
-
+____________________________________________________________________________________________
 
 **NOMBRE:**
 Juan Esteban Colorado Capera
+
 **FUNCION:**
 Diseñador-Programador
+
 **RELEVANCIA:**
 Alta
+
 **ROL EN EL SISTEMA:**
 Asegurarse de que la aplicación cumpla con los requisitos no funcionales, que sea llamativa a la vista.
+
 **CONTACTO:**
 juanesotaku100@gmail.com
+
 **RESPONSABILIDADES:**
 Asegurarse de que los requisitos no funcionales sean incluidos dentro del proyecto de forma estética.
+
 **CONOCIMIENTO:**
 habilidades esteticas y artisticas, y conocimiento de los lenguajes de programación. 
+
 **DISPONIBILIDAD:**
 Disponibilidad a la hora de trabajar 
+
 **OBJETIVOS:**
 Que la aplicación sea estéticamente atractiva, se incluyan los objetivos no funcionales dentro de la misma.
-
-
+_____________________________________________________________________________________________________________
 
 **NOMBRE:**
 Claudia Marcela Raquejo
+
 **FUNCION:**
 Profesora
+
 **RELEVANCIA:**
 Alta
+
 **ROL EN EL SISTEMA:**
 Analizar el resultado final, cerciorarse que se hayan incluido efectivamente todos los requisitos y valorar el proceso. 
+
 **CONTACTO:**
 claudia.raquejo@iefedericoozanam.edu.co
+
 **RESPONSABILIDADES:**
 Ayudar y aconsejar durante nuestro proceso de formación.
+
 **CONOCIMIENTO:**
 habilidades certificadas de programación y manejo de aplicaciones móviles.
+
 **DISPONIBILIDAD: **
 Disponibilidad para los estudiantes en horarios determinados
+
 **OBJETIVOS:**
 facilitar un poco el proceso de aprendizaje de los estudiantes.
-
+_____________________________________________________________________________________________
 
 **NOMBRE:**
 Santiago Henao Galeano
+
 **FUNCION:**
 Profesor
+
 **RELEVANCIA:** 
 Alta
+
 **ROL DEL SISTEMA:**
 Análisis del proyecto, en su formación y en la formación de los estudiantes en los conocimientos vistos en la materia
+
 **CONTACTO:**
+
 **RESPONSABILIDADES:**
 Ayudar y aconsejar durante nuestro proceso de formación para mejorar el conocimiento de nuevos temas, y adquirir habilidades de interpretación de requerimientos y demás
+
 **CONOCIMIENTO:**
 Conocimiento de análisis de situaciones problema, de cómo solucionarlas, siguiendo unos pasos establecidos
+
 **DISPONIBILIDAD:**
 Disponibilidad para retroalimentar a los estudiantes en horarios propuestos
+
 **OBJETIVOS:**
 Facilitar  el proceso de aprendizaje de los temas que se verán
-
+_________________________________________________________________________________________________-
 
 # TABLERO DE VISIÓN DEL PRODUCTO
 ## VISIÓN:
