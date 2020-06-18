@@ -1,6 +1,6 @@
-# # Welcome to the Equipo3_FO_2020
+# Welcome to the Equipo3_FO_2020
 
-##**Descripción del proyecto**_____```
+## **Descripción del proyecto** 
 
 ### Autores
 * **Juan Jose Escobar Rincon**
