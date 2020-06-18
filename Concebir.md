@@ -149,7 +149,7 @@ ________________________________________________________________________________
 **OBJETIVOS:** Enseñar a usar lenguajes de programación para construir páginas web
 ___________________________________________________________________________________________________
 
-**NOMBRE:**
+**NOMBRE:** Wiliam Arévalo Camacho
 
 **FUNCION:** Profesor
 
@@ -157,7 +157,7 @@ ________________________________________________________________________________
 
 **ROL DEL SISTEMA:** Asesor PPI
 
-**CONTACTO:**
+**CONTACTO:** cmtecnica10@elpoli.edu.co
 
 **RESPONSABILIDADES:** Aportar conocimientos a los miembros del equipo para que estos consigan un mejor desempeño, aportando pautas o formatos que guíen al equipo.
 
