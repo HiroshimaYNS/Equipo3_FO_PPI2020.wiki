@@ -188,9 +188,9 @@ Es un  proyecto para un público general, que tiene una  necesidad de alimentars
 
 * Tener una base de datos donde se guarde la información del usuario para así usarla a medida que avanza en el aplicativo
 
-* Dar recetas de cocina en la cual eduque al usuario de cómo comer de manera adecuada
+* Presentar recetas de cocina en la cual eduque al usuario de cómo comer de manera adecuada
 
-* Dar tips de cocina y ejercicios generales los cuales ayudan al usuario a autoformarse en su físico
+* Presentar tips de cocina saludable y ejercicios generales los cuales ayudan al usuario a autoformarse en su físico
 
 
 
@@ -200,7 +200,9 @@ Es un  proyecto para un público general, que tiene una  necesidad de alimentars
 * Este puede almacenar los datos del usuario para así usarlos en la base de datos y saber que ejercicios se le pueden sugerir dependiendo de su edad y peso
 
 * daremos tips de cocina los cuales ayudarán a las personas mas mayores a tener un hábito alimenticio más adecuado, para que este mejore en todo aspecto su salud
-* BENEFICIOS
+
+##  BENEFICIOS
+
 * Conocimiento de cómo alimentarse adecuadamente
 
 * Habilidades básicas de cocina con recetas saludables
@@ -208,6 +210,8 @@ Es un  proyecto para un público general, que tiene una  necesidad de alimentars
 * Beneficios tanto de salud física como mental
 
 * -Una aplicación funcional la cual tiene características de muchas otras en una sola
+
+--------------------------------------------------------------------------------------------
 
 
 # QUIEN-COMO-QUE
