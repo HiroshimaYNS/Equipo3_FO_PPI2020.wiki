@@ -3,7 +3,10 @@
 ##**Descripción del proyecto**_____```
 
 ### Autores
-Juan Jose Escobar Rincon--
-Michael Stiven Santana Carrillo--
-Juan Diego Buitrago Castro--
-Juan Esteban Colorado--
+* **Juan Jose Escobar Rincon**
+
+* **Michael Stiven Santana Carrillo**
+
+* **Juan Diego Buitrago Castro**
+
+* **Juan Esteban Colorado**
