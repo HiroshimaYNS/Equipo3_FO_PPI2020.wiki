@@ -1,8 +1,7 @@
 
 # DIAGRAMA ESPINA DE PESCADO
 
-
-![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/Espina%20de%20Pescado.png?raw=true)
+![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/Nueva%20espina.png?raw=true)
 
 # DECLARACIÓN  DEL PROBLEMA 
 Las malas prácticas alimenticias en la población general de colombia y en especial los jóvenes, son causadas principalmente por la desinformación en temas de alimentación, el sedentarismo y la constante publicidad agresiva en los medios de comunicación sobre alimentos poco nutritivos como productos empaquetados, comida chatarra y bebidas azucaradas, entre otras, lo que genera una problemática en la alimentación del público general y en especial los jóvenes qué son los más susceptibles y que suelen llegar a tener problemas como obesidad o otro tipo de trastornos alimenticios debido a malas prácticas alimenticias.
