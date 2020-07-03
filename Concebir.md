@@ -1,3 +1,4 @@
+**# ISORROPIA**
 
 # DIAGRAMA ESPINA DE PESCADO
 
@@ -5,9 +6,8 @@
 
 # DECLARACIÓN  DEL PROBLEMA 
 Las malas prácticas alimenticias en la población general de colombia y en especial los jóvenes, son causadas principalmente por la desinformación en temas de alimentación, el sedentarismo y la constante publicidad agresiva en los medios de comunicación sobre alimentos poco nutritivos como productos empaquetados, comida chatarra y bebidas azucaradas, entre otras, lo que genera una problemática en la alimentación del público general y en especial los jóvenes qué son los más susceptibles y que suelen llegar a tener problemas como obesidad o otro tipo de trastornos alimenticios debido a malas prácticas alimenticias.
+------------------------------------------------------------------------------------------------
 
-# Visión del producto
-Es un  proyecto para un público general, que tiene una  necesidad de alimentarse de manera adecuada, y ejercitarse con ejercicios útiles correspondientes a su edad y peso, se llama [ nombre del producto ], esta es una aplicación que te ayudará a como alimentarte de manera adecuada, con rutinas de ejercicio muy generales, que pudiese hacer cualquier persona; el beneficio de nuestra aplicación es que esta tiene de tips de cocina sana, alimentación y ejercicios y un control de calorías para el que quiera usarlo, nuestros competidores se especifican mucho en alguna de las partes ya declaradas, por lo tanto nosotros queremos unir todo esto y hacer que esta se caracterice mejor
 
 # INTERESADOS
 
@@ -206,7 +206,11 @@ Es un  proyecto para un público general, que tiene una  necesidad de alimentars
 
 * -Una aplicación funcional la cual tiene características de muchas otras en una sola
 
---------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------
+
+# ** VALIDACIÓN CON 5 Usuarios**
+
+
 
 
 
