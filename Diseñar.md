@@ -1,5 +1,6 @@
 # PROTOTIPO DE BAJA FIDELIDAD
-[https://marvelapp.com/prototype/5aide67](eo)
+
+[Prototipo de Marvel](https://marvelapp.com/prototype/5aide67)
 
 # VALIDACIÓN CON 5 USUARIOS
 
