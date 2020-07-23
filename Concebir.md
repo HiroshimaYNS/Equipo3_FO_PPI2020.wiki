@@ -210,6 +210,12 @@ Es un  proyecto para un público general, que tiene una  necesidad de alimentars
 
 # ** VALIDACIÓN CON 5 Usuarios**
 
+**Cristian Andres Martinez Rincon**
+
+**¿Le parece necesaria una aplicación la cual ayude a preparar recetas y enseñe ciertos ejercicios dependiendo de la edad y peso?**
+Seria muy útil ya que, tenemos demasiadas personas las cuales no se alimentan adecuadamente o de por si no hacen ejercicio, y estas 2 actividades de comer saludablemente y hacer ejercicios adecuados son muy importantes en la formación de cada personas, no porque seas flaco o gordo sino mas bien por tu misma salud, pues ser delgado no es señal de ser saludable y la verdad este pensamiento esta muy equivocado pues pueden haber personas obesas mas saludables
+
+**Angela Maria Rincon Castro**
 
 
 
