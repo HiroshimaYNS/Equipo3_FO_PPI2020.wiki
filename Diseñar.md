@@ -88,3 +88,5 @@ Es un  proyecto para un público general, que tiene una  necesidad de alimentars
 
 
 # MAPA HISTORIAS DE USUARIO
+
+![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/Mapa_Historias%20de%20usuario.png?raw=true)
