@@ -18,24 +18,6 @@
 **5.**  Como usuario requiero una aplicación que me brinde ejercicios adecuados para mi edad y peso
 --------------------------------------------------------------------------------------------
 
-## CARACTERÍSTICAS DEL PRODUCTO
-* Este a diferencia de otras aplicaciones no se centrara solo en una cosa, sino mas bien ayudara a mejorar todo lo que propone de una manera didáctica y tranquila
-
-* Este puede almacenar los datos del usuario para así usarlos en la base de datos y saber que ejercicios se le pueden sugerir dependiendo de su edad y peso
-
-* daremos tips de cocina los cuales ayudarán a las personas mas mayores a tener un hábito alimenticio más adecuado, para que este mejore en todo aspecto su salud
-
-##  BENEFICIOS
-
-* Conocimiento de cómo alimentarse adecuadamente
-
-* Habilidades básicas de cocina con recetas saludables
-
-* Beneficios tanto de salud física como mental
-
-* -Una aplicación funcional la cual tiene características de muchas otras en una sola
-----------------------------------------------------------------------------------------------------------------
-
 # CRITERIOS DE ACEPTACIÓN
 **1-** Verificar si el usuario está registrado
 -Verificar la base de datos
