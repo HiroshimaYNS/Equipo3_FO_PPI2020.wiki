@@ -212,15 +212,17 @@ Es un  proyecto para un público general, que tiene una  necesidad de alimentars
 
 **¿Le parece necesaria una aplicación la cual ayude a preparar recetas y enseñe ciertos ejercicios dependiendo de la edad y peso?**
 
-**Cristian Andres Martinez Rincon**
+**Cristian Andres Martinez Rincón**
 
 Seria muy útil ya que, tenemos demasiadas personas las cuales no se alimentan adecuadamente o de por si no hacen ejercicio, y estas 2 actividades de comer saludablemente y hacer ejercicios adecuados son muy importantes en la formación de cada personas, no porque seas flaco o gordo sino mas bien por tu misma salud, pues ser delgado no es señal de ser saludable y la verdad este pensamiento esta muy equivocado pues pueden haber personas obesas mas saludables
 
 **Angela Maria Rincon Castro**
 
-Es interesante la idea porque puede que los adolescentes que la usen, se vuelvan cocientes de que sus hábitos de vida no son los mas adecuados, tambien les ayudaría para utilizar mucho de su tiempo en pro de ellos pues pueden aprender a hacer ejercicios y también podrían aprender a hacer su propia comida y así tendrían un poco mas de independencia y adquirirían responsabilidad 
+Es interesante la idea porque puede que los adolescentes que la usen, se vuelvan cocientes de que sus hábitos de vida no son los mas adecuados, también les ayudaría para utilizar mucho de su tiempo en pro de ellos pues pueden aprender a hacer ejercicios y también podrían aprender a hacer su propia comida y así tendrían un poco mas de independencia y adquirirían responsabilidad 
 
+**María Esperanza Carrillo Mendoza**
 
+La aplicación seria de mucha ayuda, porque nos puede enseñar diferentes recetas y ayuda a conocer mas de lo que comemos a diario; los ejercicios también son útiles porque a veces uno busca ejercicios en internet o vídeos de youtube y no puede hacerlos de la mejor condición, ya sea por que son muy exigentes o por que no son como me gustan.
 
 
 
