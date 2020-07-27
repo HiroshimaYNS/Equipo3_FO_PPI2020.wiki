@@ -18,31 +18,6 @@
 **5.**  Como usuario requiero una aplicación que me brinde ejercicios adecuados para mi edad y peso
 --------------------------------------------------------------------------------------------
 
-# TABLERO DE VISIÓN DEL PRODUCTO
-## VISIÓN:
-Es un  proyecto para un público general, que tiene una  necesidad de alimentarse de manera adecuada, y ejercitarse con ejercicios útiles correspondientes a su edad y peso, se llama [ nombre del producto ], esta es una aplicación que te ayudará a como alimentarte de manera adecuada, con rutinas de ejercicio muy generales, que pudiese hacer cualquier persona; el beneficio de nuestra aplicación es que esta tiene de tips de cocina sana, alimentación y ejercicios y un control de calorías para el que quiera usarlo, nuestros competidores se especializan mucho en alguna de las partes ya declaradas, por lo tanto nosotros queremos unir todo esto y hacer que esta se caracterice mejor
-
-## INTERESADOS
-
-* Padres de familia y/o familiares: Interesados en mejorar los hábitos de alimentación y los hábitos de vida sedenta de sus hijos
-
-* Niños: Niños que quieren tener conocimientos nuevos de como alimentarse adecuadamente, y tener idea de lo bueno o malo de ciertos alimentos y cómo comer adecuadamente
-
-* Jóvenes y adultos: Personas que están interesadas en adquirir conocimientos de cómo tener recetas de cocina mas adecuadas y hábitos de ejercicio generales para su desarrollo físico
-
-
-## NECESIDADES
-
-* Crear un sistema en el cual es usuario registre su nombre con edad y peso
-
-* Tener una base de datos donde se guarde la información del usuario para así usarla a medida que avanza en el aplicativo
-
-* Presentar recetas de cocina en la cual eduque al usuario de cómo comer de manera adecuada
-
-* Presentar tips de cocina saludable y ejercicios generales los cuales ayudan al usuario a autoformarse en su físico
-
-
-
 ## CARACTERÍSTICAS DEL PRODUCTO
 * Este a diferencia de otras aplicaciones no se centrara solo en una cosa, sino mas bien ayudara a mejorar todo lo que propone de una manera didáctica y tranquila
 
