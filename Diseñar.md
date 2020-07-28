@@ -2,9 +2,7 @@
 
 [Prototipo de Marvel](https://marvelapp.com/prototype/5aide67)
 
-# VALIDACIÓN CON 5 USUARIOS
-
-
+------------------------------------------------------------------------------------------------
 
 # HISTORIAS DE USUARIOS
 **1.**  Como un usuario, deseo mejorar mis hábitos alimenticios, para que mi salud y estado  físico se mantenga estable, de preferencia que tengan recetas y especificaciones.
