@@ -46,3 +46,12 @@
 # MAPA HISTORIAS DE USUARIO
 
 ![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/Mapa_Historias%20de%20usuario.png?raw=true)
+
+------------------------------------------------------------------------------------------------------------------------
+# Cuadro de Tareas
+
+![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/diagrma%20de%20tareas%201.png?raw=true)
+
+![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/diagrama%20de%20tareas%202.png?raw=true)
+
+![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/Diagrama%20de%20tareas%203.png?raw=true)
