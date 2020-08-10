@@ -55,3 +55,10 @@
 ![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/diagrama%20de%20tareas%202.png?raw=true)
 
 ![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/Diagrama%20de%20tareas%203.png?raw=true)
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+# CUADRO DE OBJETOS CON METODOLOGÍA OOUX
+
+![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/Semana%209.png?raw=true)
+
