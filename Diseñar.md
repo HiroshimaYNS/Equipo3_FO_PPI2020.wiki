@@ -48,6 +48,28 @@
 ![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/Mapa_Historias%20de%20usuario.png?raw=true)
 
 ------------------------------------------------------------------------------------------------------------------------
+
+#  VALIDACIÓN CON 5 Usuarios
+
+**¿Le parece necesaria una aplicación la cual ayude a preparar recetas y enseñe ciertos ejercicios dependiendo de la edad y peso?**
+
+**Cristian Andres Martinez Rincón**
+
+Seria muy útil ya que, tenemos demasiadas personas las cuales no se alimentan adecuadamente o de por si no hacen ejercicio, y estas 2 actividades de comer saludablemente y hacer ejercicios adecuados son muy importantes en la formación de cada personas, no porque seas flaco o gordo sino mas bien por tu misma salud, pues ser delgado no es señal de ser saludable y la verdad este pensamiento esta muy equivocado pues pueden haber personas obesas mas saludables
+
+**Angela Maria Rincon Castro**
+
+Es interesante la idea porque puede que los adolescentes que la usen, se vuelvan cocientes de que sus hábitos de vida no son los mas adecuados, también les ayudaría para utilizar mucho de su tiempo en pro de ellos pues pueden aprender a hacer ejercicios y también podrían aprender a hacer su propia comida y así tendrían un poco mas de independencia y adquirirían responsabilidad 
+
+**María Esperanza Carrillo Mendoza**
+
+La aplicación seria de mucha ayuda, porque nos puede enseñar diferentes recetas y ayuda a conocer mas de lo que comemos a diario; los ejercicios también son útiles porque a veces uno busca ejercicios en internet o vídeos de youtube y no puede hacerlos de la mejor condición, ya sea por que son muy exigentes o por que no son como me gustan.
+
+**Sebastian Martinez Rincon**
+
+Creo que la aplicación puede ir por un buen camino si saben como administrarla, pues seria muy bueno para muchas personas que necesiten recetas de cocina a la mano y no quieran buscar en youtube, y si se expandiera, esta pudiese solucionar problema en otros países y demás, pues en latinoamerica tenemos países con gran indice de obesidad uno de ellos seria mexico, y es el país con mas niños obesos de latinoamerica 
+
+------------------------------------------------------------------------------------------------------------------------
 # Cuadro de Tareas
 
 ![](https://github.com/HiroshimaYNS/Equipo3_FO_PPI2020/blob/master/diagrma%20de%20tareas%201.png?raw=true)
