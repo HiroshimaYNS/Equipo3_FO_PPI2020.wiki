@@ -53,13 +53,20 @@
 
 **¿Le parece necesaria una aplicación la cual ayude a preparar recetas y enseñe ciertos ejercicios dependiendo de la edad y peso?**
 
-**Cristian Andres Martinez Rincón**
-
-Seria muy útil ya que, tenemos demasiadas personas las cuales no se alimentan adecuadamente o de por si no hacen ejercicio, y estas 2 actividades de comer saludablemente y hacer ejercicios adecuados son muy importantes en la formación de cada personas, no porque seas flaco o gordo sino mas bien por tu misma salud, pues ser delgado no es señal de ser saludable y la verdad este pensamiento esta muy equivocado pues pueden haber personas obesas mas saludables
-
 **Angela Maria Rincon Castro**
 
 Es interesante la idea porque puede que los adolescentes que la usen, se vuelvan cocientes de que sus hábitos de vida no son los mas adecuados, también les ayudaría para utilizar mucho de su tiempo en pro de ellos pues pueden aprender a hacer ejercicios y también podrían aprender a hacer su propia comida y así tendrían un poco mas de independencia y adquirirían responsabilidad 
+**|Cargo:|** Auxiliar de cartera 
+**|¿Es clara la forma en como el prototipo soluciona el problema?|** Desde mi perspectiva esta bien diseñado y podría destacar entre otras aplicaciones por lo que combinan dentro de esta 
+**|¿Que sugerencia tiene?¿Es fácil de usar?|** Creo en la vista que se me dio se podría mejorar la parte de convinacion de colores, para que esta tenga colores mucho mas bonitos o suaves para la vista del usuario
+
+**Cristian Andres Martinez Rincón**
+
+Seria muy útil ya que, tenemos demasiadas personas las cuales no se alimentan adecuadamente o de por si no hacen ejercicio, y estas 2 actividades de comer saludablemente y hacer ejercicios adecuados son muy importantes en la formación de cada personas, no porque seas flaco o gordo sino mas bien por tu misma salud, pues ser delgado no es señal de ser saludable y la verdad este pensamiento esta muy equivocado pues pueden haber personas obesas mas saludables
+**|Cargo:|** Entrenador Personal
+**|¿Es clara la forma en como el prototipo soluciona el problema?|** EL problema es dificil de solucionar, ya que esta el problema de que el usuario en verdad use la aplicación y que no la olvide entre otras que la tenga, pero se acerca para ayudar a que las personas que la puedan usar sean un poco cocientes o miren cosas nuevas las cuales le ayudan
+**|¿Que sugerencia tiene?¿Es fácil de usar?|** En el registro se podría quitar el ingresar la edad, pues este no afecta en lo que pueda hacer alguien, lo que mas afecta seria la preparación física que tenga el que la usa, por lo tanto podrían poner algún filtro o algo que ayude a las personas a escoger las rutinas que quieren hacer pues si se le pone una rutina muy fácil a alguien con experiencia este no la usara, y si el caso es de ponerle un rutina muy difícil a alguien sin experiencia, se podría lesionar 
+
 
 **María Esperanza Carrillo Mendoza**
 
