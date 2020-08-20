@@ -67,14 +67,19 @@ Seria muy útil ya que, tenemos demasiadas personas las cuales no se alimentan a
 **|¿Es clara la forma en como el prototipo soluciona el problema?|** EL problema es dificil de solucionar, ya que esta el problema de que el usuario en verdad use la aplicación y que no la olvide entre otras que la tenga, pero se acerca para ayudar a que las personas que la puedan usar sean un poco cocientes o miren cosas nuevas las cuales le ayudan
 **|¿Que sugerencia tiene?¿Es fácil de usar?|** En el registro se podría quitar el ingresar la edad, pues este no afecta en lo que pueda hacer alguien, lo que mas afecta seria la preparación física que tenga el que la usa, por lo tanto podrían poner algún filtro o algo que ayude a las personas a escoger las rutinas que quieren hacer pues si se le pone una rutina muy fácil a alguien con experiencia este no la usara, y si el caso es de ponerle un rutina muy difícil a alguien sin experiencia, se podría lesionar 
 
+**Sebastian Martinez Rincon**
+
+Creo que la aplicación puede ir por un buen camino si saben como administrarla, pues seria muy bueno para muchas personas que necesiten recetas de cocina a la mano y no quieran buscar en youtube, y si se expandiera, esta pudiese solucionar problema en otros países y demás, pues en latinoamerica tenemos países con gran indice de obesidad uno de ellos seria mexico, y es el país con mas niños obesos de latinoamerica 
+**|Cargo:|** Estudiante de medicina
+**|¿Es clara la forma en como el prototipo soluciona el problema?|** Es clara
+**|¿Que sugerencia tiene?¿Es fácil de usar?|** Su funcionamiento es bueno y tiene una buena interfaz 
+
 
 **María Esperanza Carrillo Mendoza**
 
 La aplicación seria de mucha ayuda, porque nos puede enseñar diferentes recetas y ayuda a conocer mas de lo que comemos a diario; los ejercicios también son útiles porque a veces uno busca ejercicios en internet o vídeos de youtube y no puede hacerlos de la mejor condición, ya sea por que son muy exigentes o por que no son como me gustan.
 
-**Sebastian Martinez Rincon**
 
-Creo que la aplicación puede ir por un buen camino si saben como administrarla, pues seria muy bueno para muchas personas que necesiten recetas de cocina a la mano y no quieran buscar en youtube, y si se expandiera, esta pudiese solucionar problema en otros países y demás, pues en latinoamerica tenemos países con gran indice de obesidad uno de ellos seria mexico, y es el país con mas niños obesos de latinoamerica 
 
 ------------------------------------------------------------------------------------------------------------------------
 # Cuadro de Tareas
