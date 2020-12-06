@@ -14,5 +14,17 @@ El proyecto se basa en dar a conocer información de las prácticas alimentarias
 * **Juan Esteban Colorado**
 
 **VIDEO PRESENTACION ISORROPIA**
+ 
 
 [Video_Proyecto](https://youtu.be/djvP2_sgTz4)
+
+-------------------------------------
+
+**Despliegue**
+[Isorropia](https://isorropia-1.vercel.app/inicio)
+
+**Backend**
+[Backend_Isorropia](https://github.com/HiroshimaYNS/Backend_isorropia)
+
+**Frontend**
+[Frontend_Isorropia](https://github.com/HiroshimaYNS/isorropia-1)
