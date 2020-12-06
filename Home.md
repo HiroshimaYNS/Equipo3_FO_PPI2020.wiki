@@ -20,11 +20,11 @@ El proyecto se basa en dar a conocer información de las prácticas alimentarias
 
 -------------------------------------
 
-**Despliegue**
+## **Despliegue:**
 [Isorropia](https://isorropia-1.vercel.app/inicio)
 
-**Backend**
+## **Backend:**
 [Backend_Isorropia](https://github.com/HiroshimaYNS/Backend_isorropia)
 
-**Frontend**
+## **Frontend:**
 [Frontend_Isorropia](https://github.com/HiroshimaYNS/isorropia-1)
